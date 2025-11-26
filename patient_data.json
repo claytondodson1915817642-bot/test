@@ -1,0 +1,823 @@
+{
+  "simulation_metadata": {
+    "generated_date": "2025-11-26",
+    "purpose": "Medical Education Simulation",
+    "disclaimer": "This is fictional patient data for educational purposes only"
+  },
+  "patients": [
+    {
+      "patient_id": "SIM-001",
+      "demographics": {
+        "first_name": "Robert",
+        "last_name": "Chen",
+        "date_of_birth": "1958-03-14",
+        "age": 67,
+        "sex": "Male",
+        "gender": "Male",
+        "blood_type": "A+",
+        "height_cm": 175,
+        "weight_kg": 88.5,
+        "bmi": 28.9,
+        "ethnicity": "Asian",
+        "primary_language": "English",
+        "marital_status": "Married",
+        "emergency_contact": {
+          "name": "Linda Chen",
+          "relationship": "Spouse",
+          "phone": "555-0142"
+        }
+      },
+      "chief_complaint": "Chest pain and shortness of breath for 2 hours",
+      "vital_signs": {
+        "timestamp": "2025-11-26T08:30:00Z",
+        "heart_rate_bpm": 98,
+        "blood_pressure_systolic": 158,
+        "blood_pressure_diastolic": 94,
+        "respiratory_rate": 22,
+        "oxygen_saturation": 94,
+        "temperature_celsius": 37.1,
+        "pain_scale": 7
+      },
+      "medical_history": {
+        "conditions": [
+          {
+            "condition": "Type 2 Diabetes Mellitus",
+            "diagnosed_year": 2010,
+            "status": "Controlled"
+          },
+          {
+            "condition": "Hypertension",
+            "diagnosed_year": 2008,
+            "status": "Controlled with medication"
+          },
+          {
+            "condition": "Hyperlipidemia",
+            "diagnosed_year": 2012,
+            "status": "Controlled with medication"
+          }
+        ],
+        "surgical_history": [
+          {
+            "procedure": "Appendectomy",
+            "year": 1985
+          },
+          {
+            "procedure": "Right knee arthroscopy",
+            "year": 2018
+          }
+        ],
+        "allergies": [
+          {
+            "allergen": "Penicillin",
+            "reaction": "Rash and hives",
+            "severity": "Moderate"
+          }
+        ],
+        "family_history": [
+          {
+            "condition": "Coronary Artery Disease",
+            "relative": "Father",
+            "age_at_diagnosis": 62
+          },
+          {
+            "condition": "Type 2 Diabetes",
+            "relative": "Mother",
+            "age_at_diagnosis": 55
+          }
+        ]
+      },
+      "current_medications": [
+        {
+          "name": "Metformin",
+          "dose": "1000mg",
+          "frequency": "Twice daily",
+          "route": "Oral"
+        },
+        {
+          "name": "Lisinopril",
+          "dose": "20mg",
+          "frequency": "Once daily",
+          "route": "Oral"
+        },
+        {
+          "name": "Atorvastatin",
+          "dose": "40mg",
+          "frequency": "Once daily at bedtime",
+          "route": "Oral"
+        },
+        {
+          "name": "Aspirin",
+          "dose": "81mg",
+          "frequency": "Once daily",
+          "route": "Oral"
+        }
+      ],
+      "social_history": {
+        "smoking": {
+          "status": "Former smoker",
+          "pack_years": 15,
+          "quit_year": 2015
+        },
+        "alcohol": {
+          "status": "Social drinker",
+          "drinks_per_week": 3
+        },
+        "occupation": "Retired accountant",
+        "exercise": "Walks 20 minutes daily"
+      },
+      "lab_results": {
+        "collection_date": "2025-11-26",
+        "complete_blood_count": {
+          "wbc": 8.2,
+          "rbc": 4.8,
+          "hemoglobin": 14.2,
+          "hematocrit": 42.5,
+          "platelets": 245
+        },
+        "basic_metabolic_panel": {
+          "sodium": 140,
+          "potassium": 4.2,
+          "chloride": 102,
+          "co2": 24,
+          "bun": 22,
+          "creatinine": 1.2,
+          "glucose": 142
+        },
+        "cardiac_markers": {
+          "troponin_i": 0.08,
+          "bnp": 285,
+          "ck_mb": 6.2
+        },
+        "lipid_panel": {
+          "total_cholesterol": 195,
+          "ldl": 110,
+          "hdl": 42,
+          "triglycerides": 215
+        },
+        "hba1c": 7.2
+      },
+      "diagnostic_imaging": {
+        "ecg": {
+          "date": "2025-11-26T08:45:00Z",
+          "findings": "ST depression in leads V4-V6, T-wave inversions in lateral leads",
+          "interpretation": "Findings consistent with possible NSTEMI"
+        },
+        "chest_xray": {
+          "date": "2025-11-26T09:00:00Z",
+          "findings": "Mild cardiomegaly, no acute pulmonary infiltrates, no pleural effusion"
+        }
+      },
+      "clinical_notes": "67-year-old male presenting with substernal chest pressure radiating to left arm, associated with diaphoresis and dyspnea. Symptoms began approximately 2 hours prior to arrival. Patient has multiple cardiac risk factors including diabetes, hypertension, hyperlipidemia, former smoking history, and family history of CAD. ECG changes and elevated troponin concerning for NSTEMI. Recommend cardiology consult and consideration for cardiac catheterization."
+    },
+    {
+      "patient_id": "SIM-002",
+      "demographics": {
+        "first_name": "Maria",
+        "last_name": "Rodriguez",
+        "date_of_birth": "1992-07-22",
+        "age": 33,
+        "sex": "Female",
+        "gender": "Female",
+        "blood_type": "O+",
+        "height_cm": 163,
+        "weight_kg": 68.2,
+        "bmi": 25.7,
+        "ethnicity": "Hispanic",
+        "primary_language": "Spanish",
+        "marital_status": "Single",
+        "emergency_contact": {
+          "name": "Carlos Rodriguez",
+          "relationship": "Brother",
+          "phone": "555-0198"
+        }
+      },
+      "chief_complaint": "Severe abdominal pain for 12 hours, fever, and nausea",
+      "vital_signs": {
+        "timestamp": "2025-11-26T10:15:00Z",
+        "heart_rate_bpm": 108,
+        "blood_pressure_systolic": 118,
+        "blood_pressure_diastolic": 72,
+        "respiratory_rate": 18,
+        "oxygen_saturation": 98,
+        "temperature_celsius": 38.6,
+        "pain_scale": 8
+      },
+      "medical_history": {
+        "conditions": [
+          {
+            "condition": "Gastroesophageal Reflux Disease",
+            "diagnosed_year": 2020,
+            "status": "Controlled with medication"
+          }
+        ],
+        "surgical_history": [],
+        "allergies": [
+          {
+            "allergen": "Sulfa drugs",
+            "reaction": "Anaphylaxis",
+            "severity": "Severe"
+          },
+          {
+            "allergen": "Shellfish",
+            "reaction": "Hives and throat swelling",
+            "severity": "Severe"
+          }
+        ],
+        "family_history": [
+          {
+            "condition": "Breast Cancer",
+            "relative": "Mother",
+            "age_at_diagnosis": 48
+          }
+        ],
+        "obstetric_history": {
+          "gravida": 0,
+          "para": 0,
+          "last_menstrual_period": "2025-11-10"
+        }
+      },
+      "current_medications": [
+        {
+          "name": "Omeprazole",
+          "dose": "20mg",
+          "frequency": "Once daily",
+          "route": "Oral"
+        },
+        {
+          "name": "Oral Contraceptive",
+          "dose": "Standard",
+          "frequency": "Once daily",
+          "route": "Oral"
+        }
+      ],
+      "social_history": {
+        "smoking": {
+          "status": "Never smoker"
+        },
+        "alcohol": {
+          "status": "Occasional",
+          "drinks_per_week": 2
+        },
+        "occupation": "Elementary school teacher",
+        "exercise": "Yoga 3 times weekly"
+      },
+      "lab_results": {
+        "collection_date": "2025-11-26",
+        "complete_blood_count": {
+          "wbc": 14.8,
+          "rbc": 4.2,
+          "hemoglobin": 12.8,
+          "hematocrit": 38.5,
+          "platelets": 298
+        },
+        "basic_metabolic_panel": {
+          "sodium": 138,
+          "potassium": 3.8,
+          "chloride": 100,
+          "co2": 22,
+          "bun": 14,
+          "creatinine": 0.8,
+          "glucose": 98
+        },
+        "liver_function": {
+          "ast": 28,
+          "alt": 32,
+          "alkaline_phosphatase": 68,
+          "total_bilirubin": 0.8
+        },
+        "urinalysis": {
+          "appearance": "Clear",
+          "specific_gravity": 1.020,
+          "ph": 6.0,
+          "protein": "Negative",
+          "glucose": "Negative",
+          "blood": "Negative",
+          "leukocyte_esterase": "Negative",
+          "nitrite": "Negative"
+        },
+        "urine_pregnancy_test": "Negative"
+      },
+      "diagnostic_imaging": {
+        "ct_abdomen_pelvis": {
+          "date": "2025-11-26T11:00:00Z",
+          "findings": "Dilated appendix measuring 12mm with periappendiceal fat stranding, no free air, no abscess formation",
+          "interpretation": "Findings consistent with acute uncomplicated appendicitis"
+        }
+      },
+      "physical_examination": {
+        "general": "Appears uncomfortable, lying still on stretcher",
+        "abdomen": "Tenderness to palpation in right lower quadrant with guarding, positive McBurney's point tenderness, positive Rovsing's sign, no rebound tenderness",
+        "bowel_sounds": "Hypoactive"
+      },
+      "clinical_notes": "33-year-old female presenting with classic presentation of acute appendicitis. Pain began periumbilically and migrated to RLQ over 12 hours. Associated with fever, nausea, and anorexia. CT confirms acute appendicitis without perforation. Recommend surgical consult for laparoscopic appendectomy. NPO status initiated."
+    },
+    {
+      "patient_id": "SIM-003",
+      "demographics": {
+        "first_name": "James",
+        "last_name": "Thompson",
+        "date_of_birth": "1945-11-08",
+        "age": 80,
+        "sex": "Male",
+        "gender": "Male",
+        "blood_type": "B-",
+        "height_cm": 180,
+        "weight_kg": 76.3,
+        "bmi": 23.5,
+        "ethnicity": "Caucasian",
+        "primary_language": "English",
+        "marital_status": "Widowed",
+        "emergency_contact": {
+          "name": "Sarah Thompson-Miller",
+          "relationship": "Daughter",
+          "phone": "555-0256"
+        }
+      },
+      "chief_complaint": "Confusion and weakness for 2 days, found on floor by daughter",
+      "vital_signs": {
+        "timestamp": "2025-11-26T14:00:00Z",
+        "heart_rate_bpm": 88,
+        "blood_pressure_systolic": 102,
+        "blood_pressure_diastolic": 58,
+        "respiratory_rate": 20,
+        "oxygen_saturation": 92,
+        "temperature_celsius": 38.9,
+        "pain_scale": 2
+      },
+      "medical_history": {
+        "conditions": [
+          {
+            "condition": "Atrial Fibrillation",
+            "diagnosed_year": 2018,
+            "status": "Rate controlled"
+          },
+          {
+            "condition": "Chronic Kidney Disease Stage 3",
+            "diagnosed_year": 2019,
+            "status": "Stable"
+          },
+          {
+            "condition": "Benign Prostatic Hyperplasia",
+            "diagnosed_year": 2015,
+            "status": "Managed with medication"
+          },
+          {
+            "condition": "Osteoarthritis",
+            "diagnosed_year": 2010,
+            "status": "Chronic"
+          },
+          {
+            "condition": "Mild Cognitive Impairment",
+            "diagnosed_year": 2023,
+            "status": "Stable"
+          }
+        ],
+        "surgical_history": [
+          {
+            "procedure": "CABG x3",
+            "year": 2016
+          },
+          {
+            "procedure": "Right hip replacement",
+            "year": 2019
+          },
+          {
+            "procedure": "Cataract surgery bilateral",
+            "year": 2021
+          }
+        ],
+        "allergies": [
+          {
+            "allergen": "Codeine",
+            "reaction": "Severe constipation and confusion",
+            "severity": "Moderate"
+          },
+          {
+            "allergen": "Iodinated contrast",
+            "reaction": "Hives",
+            "severity": "Mild"
+          }
+        ],
+        "family_history": [
+          {
+            "condition": "Alzheimer's Disease",
+            "relative": "Mother",
+            "age_at_diagnosis": 78
+          },
+          {
+            "condition": "Stroke",
+            "relative": "Father",
+            "age_at_diagnosis": 70
+          }
+        ]
+      },
+      "current_medications": [
+        {
+          "name": "Warfarin",
+          "dose": "5mg",
+          "frequency": "Once daily",
+          "route": "Oral"
+        },
+        {
+          "name": "Metoprolol Succinate",
+          "dose": "50mg",
+          "frequency": "Once daily",
+          "route": "Oral"
+        },
+        {
+          "name": "Tamsulosin",
+          "dose": "0.4mg",
+          "frequency": "Once daily at bedtime",
+          "route": "Oral"
+        },
+        {
+          "name": "Donepezil",
+          "dose": "5mg",
+          "frequency": "Once daily at bedtime",
+          "route": "Oral"
+        },
+        {
+          "name": "Acetaminophen",
+          "dose": "650mg",
+          "frequency": "As needed for pain",
+          "route": "Oral"
+        }
+      ],
+      "social_history": {
+        "smoking": {
+          "status": "Former smoker",
+          "pack_years": 40,
+          "quit_year": 2005
+        },
+        "alcohol": {
+          "status": "None currently",
+          "notes": "Social drinker until 2020"
+        },
+        "living_situation": "Lives alone in single-story home",
+        "occupation": "Retired engineer",
+        "functional_status": "Independent with ADLs, uses cane for ambulation"
+      },
+      "lab_results": {
+        "collection_date": "2025-11-26",
+        "complete_blood_count": {
+          "wbc": 16.5,
+          "rbc": 3.9,
+          "hemoglobin": 11.8,
+          "hematocrit": 35.2,
+          "platelets": 189
+        },
+        "basic_metabolic_panel": {
+          "sodium": 128,
+          "potassium": 5.1,
+          "chloride": 94,
+          "co2": 18,
+          "bun": 48,
+          "creatinine": 2.4,
+          "glucose": 165
+        },
+        "urinalysis": {
+          "appearance": "Cloudy",
+          "specific_gravity": 1.030,
+          "ph": 7.5,
+          "protein": "Trace",
+          "glucose": "Negative",
+          "blood": "Trace",
+          "leukocyte_esterase": "3+",
+          "nitrite": "Positive",
+          "wbc_per_hpf": ">50",
+          "bacteria": "Many"
+        },
+        "coagulation": {
+          "inr": 2.8,
+          "pt": 32.5
+        },
+        "lactate": 2.8,
+        "procalcitonin": 4.2
+      },
+      "diagnostic_imaging": {
+        "chest_xray": {
+          "date": "2025-11-26T14:30:00Z",
+          "findings": "No acute infiltrates, stable cardiomegaly, post-surgical changes from CABG"
+        },
+        "ct_head": {
+          "date": "2025-11-26T15:00:00Z",
+          "findings": "Age-appropriate atrophy, no acute intracranial hemorrhage or mass effect, chronic small vessel ischemic changes"
+        }
+      },
+      "physical_examination": {
+        "general": "Elderly male, appears lethargic but arousable, oriented to person only",
+        "cardiovascular": "Irregularly irregular rhythm, no murmurs",
+        "pulmonary": "Clear to auscultation bilaterally",
+        "abdomen": "Soft, non-tender, suprapubic fullness noted",
+        "neurologic": "Moving all extremities, no focal deficits, CAM positive for delirium",
+        "skin": "Warm, dry, no rashes or wounds"
+      },
+      "clinical_notes": "80-year-old male with multiple comorbidities presenting with acute delirium likely secondary to complicated UTI/urosepsis. Labs notable for leukocytosis, acute kidney injury (baseline Cr 1.6), hyponatremia, elevated lactate and procalcitonin. Urinalysis consistent with UTI. Meeting 2 SIRS criteria. Recommend IV fluid resuscitation, blood and urine cultures, empiric antibiotics (avoid nephrotoxic agents given AKI), Foley catheter placement, and hold warfarin given elevated INR. Consider ICU admission if not responsive to initial fluid resuscitation."
+    },
+    {
+      "patient_id": "SIM-004",
+      "demographics": {
+        "first_name": "Emily",
+        "last_name": "Nakamura",
+        "date_of_birth": "2015-04-03",
+        "age": 10,
+        "sex": "Female",
+        "gender": "Female",
+        "blood_type": "AB+",
+        "height_cm": 140,
+        "weight_kg": 32.5,
+        "bmi": 16.6,
+        "ethnicity": "Asian",
+        "primary_language": "English",
+        "emergency_contact": {
+          "name": "Kenji Nakamura",
+          "relationship": "Father",
+          "phone": "555-0321"
+        }
+      },
+      "chief_complaint": "Wheezing and difficulty breathing for 4 hours",
+      "vital_signs": {
+        "timestamp": "2025-11-26T16:45:00Z",
+        "heart_rate_bpm": 124,
+        "blood_pressure_systolic": 108,
+        "blood_pressure_diastolic": 68,
+        "respiratory_rate": 32,
+        "oxygen_saturation": 91,
+        "temperature_celsius": 37.4,
+        "pain_scale": 3
+      },
+      "medical_history": {
+        "conditions": [
+          {
+            "condition": "Asthma - Moderate Persistent",
+            "diagnosed_year": 2019,
+            "status": "Controlled with daily medications"
+          },
+          {
+            "condition": "Allergic Rhinitis",
+            "diagnosed_year": 2020,
+            "status": "Seasonal"
+          },
+          {
+            "condition": "Eczema",
+            "diagnosed_year": 2016,
+            "status": "Mild, intermittent"
+          }
+        ],
+        "surgical_history": [
+          {
+            "procedure": "Bilateral myringotomy tubes",
+            "year": 2018
+          }
+        ],
+        "allergies": [
+          {
+            "allergen": "Peanuts",
+            "reaction": "Anaphylaxis",
+            "severity": "Severe - carries EpiPen"
+          },
+          {
+            "allergen": "Tree nuts",
+            "reaction": "Hives and vomiting",
+            "severity": "Moderate"
+          },
+          {
+            "allergen": "Cats",
+            "reaction": "Wheezing and nasal congestion",
+            "severity": "Moderate"
+          }
+        ],
+        "immunizations": {
+          "status": "Up to date per CDC schedule",
+          "flu_vaccine": "2025-10-15",
+          "covid_vaccine": "2025-09-20"
+        },
+        "birth_history": {
+          "gestational_age_weeks": 39,
+          "birth_weight_kg": 3.2,
+          "delivery": "Vaginal",
+          "complications": "None"
+        }
+      },
+      "current_medications": [
+        {
+          "name": "Fluticasone/Salmeterol (Advair)",
+          "dose": "100/50mcg",
+          "frequency": "Twice daily",
+          "route": "Inhaled"
+        },
+        {
+          "name": "Montelukast (Singulair)",
+          "dose": "5mg",
+          "frequency": "Once daily at bedtime",
+          "route": "Oral"
+        },
+        {
+          "name": "Albuterol (ProAir)",
+          "dose": "2 puffs",
+          "frequency": "As needed for wheezing",
+          "route": "Inhaled"
+        },
+        {
+          "name": "Cetirizine",
+          "dose": "10mg",
+          "frequency": "Once daily",
+          "route": "Oral"
+        },
+        {
+          "name": "Epinephrine auto-injector",
+          "dose": "0.15mg",
+          "frequency": "As needed for anaphylaxis",
+          "route": "Intramuscular"
+        }
+      ],
+      "social_history": {
+        "school": "5th grade, honor student",
+        "activities": "Swimming, piano lessons",
+        "lives_with": "Both parents and younger brother (age 7)",
+        "secondhand_smoke_exposure": "None",
+        "pets": "None (due to allergies)"
+      },
+      "triggering_event": "Visited friend's house with cats approximately 5 hours ago, began wheezing shortly after leaving. Used rescue inhaler 4 times at home with minimal relief.",
+      "lab_results": {
+        "collection_date": "2025-11-26",
+        "venous_blood_gas": {
+          "ph": 7.38,
+          "pco2": 42,
+          "po2": 75,
+          "hco3": 24
+        },
+        "complete_blood_count": {
+          "wbc": 9.8,
+          "rbc": 4.6,
+          "hemoglobin": 12.8,
+          "hematocrit": 38.5,
+          "platelets": 285,
+          "eosinophils_percent": 8
+        }
+      },
+      "diagnostic_imaging": {
+        "chest_xray": {
+          "date": "2025-11-26T17:00:00Z",
+          "findings": "Hyperinflation of lungs bilaterally, no focal infiltrates or pneumothorax, no cardiomegaly"
+        }
+      },
+      "physical_examination": {
+        "general": "Alert, anxious-appearing child in mild respiratory distress, speaking in short phrases",
+        "heent": "Nasal turbinates edematous, clear rhinorrhea",
+        "pulmonary": "Diffuse expiratory wheezes bilaterally, prolonged expiratory phase, moderate intercostal retractions, no stridor",
+        "cardiovascular": "Tachycardic, regular rhythm, no murmur",
+        "skin": "No cyanosis, mild perioral pallor"
+      },
+      "asthma_severity_assessment": {
+        "peak_flow": "55% of predicted",
+        "classification": "Moderate exacerbation"
+      },
+      "clinical_notes": "10-year-old female with moderate persistent asthma presenting with moderate acute exacerbation triggered by cat exposure. Failed home management with multiple albuterol treatments. On arrival showing signs of moderate respiratory distress with bilateral wheezing, tachypnea, retractions, and hypoxia. Recommend continuous albuterol nebulization, systemic corticosteroids (oral prednisone or IV methylprednisolone), supplemental oxygen to maintain SpO2 >94%, ipratropium nebulization, and close monitoring. Consider magnesium sulfate if inadequate response to initial treatment."
+    },
+    {
+      "patient_id": "SIM-005",
+      "demographics": {
+        "first_name": "David",
+        "last_name": "Okonkwo",
+        "date_of_birth": "1988-09-17",
+        "age": 37,
+        "sex": "Male",
+        "gender": "Male",
+        "blood_type": "O-",
+        "height_cm": 188,
+        "weight_kg": 95.2,
+        "bmi": 26.9,
+        "ethnicity": "African American",
+        "primary_language": "English",
+        "marital_status": "Married",
+        "emergency_contact": {
+          "name": "Grace Okonkwo",
+          "relationship": "Wife",
+          "phone": "555-0478"
+        }
+      },
+      "chief_complaint": "Severe headache, worst of life, sudden onset 1 hour ago",
+      "vital_signs": {
+        "timestamp": "2025-11-26T19:30:00Z",
+        "heart_rate_bpm": 92,
+        "blood_pressure_systolic": 178,
+        "blood_pressure_diastolic": 102,
+        "respiratory_rate": 16,
+        "oxygen_saturation": 99,
+        "temperature_celsius": 37.0,
+        "pain_scale": 10
+      },
+      "medical_history": {
+        "conditions": [
+          {
+            "condition": "Migraine headaches",
+            "diagnosed_year": 2012,
+            "status": "Episodic, 1-2 per month"
+          }
+        ],
+        "surgical_history": [
+          {
+            "procedure": "ACL reconstruction left knee",
+            "year": 2010
+          }
+        ],
+        "allergies": [],
+        "family_history": [
+          {
+            "condition": "Hypertension",
+            "relative": "Father",
+            "age_at_diagnosis": 45
+          },
+          {
+            "condition": "Intracranial aneurysm",
+            "relative": "Maternal aunt",
+            "age_at_diagnosis": 52,
+            "notes": "Ruptured, survived with surgical repair"
+          }
+        ]
+      },
+      "current_medications": [
+        {
+          "name": "Sumatriptan",
+          "dose": "100mg",
+          "frequency": "As needed for migraines",
+          "route": "Oral"
+        },
+        {
+          "name": "Ibuprofen",
+          "dose": "400mg",
+          "frequency": "As needed",
+          "route": "Oral"
+        }
+      ],
+      "social_history": {
+        "smoking": {
+          "status": "Never smoker"
+        },
+        "alcohol": {
+          "status": "Social drinker",
+          "drinks_per_week": 4
+        },
+        "drugs": {
+          "status": "Denies illicit drug use"
+        },
+        "occupation": "Software engineer",
+        "exercise": "Weight training 4 times weekly, basketball weekly"
+      },
+      "history_of_present_illness": "Patient was at work when he experienced sudden onset of severe headache, described as 'like being hit in the back of the head with a bat.' Headache is occipital, radiating to neck. Associated with one episode of vomiting and photophobia. Denies loss of consciousness, seizure, or focal weakness. This headache is distinctly different from his typical migraines, which are unilateral and gradual in onset. Did not take any medications prior to arrival.",
+      "physical_examination": {
+        "general": "Alert, uncomfortable, lying in darkened room with eyes closed",
+        "heent": "Pupils equal and reactive, photophobia noted",
+        "neck": "Nuchal rigidity present, positive Kernig sign, positive Brudzinski sign",
+        "neurologic": {
+          "mental_status": "Alert and oriented x4, GCS 15",
+          "cranial_nerves": "II-XII intact, no ptosis or anisocoria",
+          "motor": "5/5 strength in all extremities",
+          "sensory": "Intact to light touch throughout",
+          "reflexes": "2+ and symmetric",
+          "coordination": "Finger-to-nose intact bilaterally"
+        },
+        "cardiovascular": "Regular rate and rhythm, no murmurs"
+      },
+      "lab_results": {
+        "collection_date": "2025-11-26",
+        "complete_blood_count": {
+          "wbc": 11.2,
+          "rbc": 5.1,
+          "hemoglobin": 15.2,
+          "hematocrit": 45.8,
+          "platelets": 268
+        },
+        "basic_metabolic_panel": {
+          "sodium": 141,
+          "potassium": 4.0,
+          "chloride": 103,
+          "co2": 25,
+          "bun": 16,
+          "creatinine": 1.0,
+          "glucose": 105
+        },
+        "coagulation": {
+          "pt": 12.5,
+          "inr": 1.0,
+          "ptt": 28
+        }
+      },
+      "diagnostic_imaging": {
+        "ct_head_noncontrast": {
+          "date": "2025-11-26T19:50:00Z",
+          "findings": "Hyperdense material in basal cisterns and sylvian fissures bilaterally consistent with acute subarachnoid hemorrhage. No hydrocephalus. No midline shift.",
+          "interpretation": "Acute subarachnoid hemorrhage, Fisher Grade 3"
+        },
+        "ct_angiography_head": {
+          "date": "2025-11-26T20:15:00Z",
+          "findings": "6mm saccular aneurysm at the anterior communicating artery",
+          "interpretation": "AComm aneurysm, likely source of SAH"
+        }
+      },
+      "hunt_hess_grade": 2,
+      "clinical_notes": "37-year-old male presenting with thunderclap headache, meningismus, and imaging confirming SAH secondary to ruptured AComm aneurysm. Hunt-Hess Grade 2, Fisher Grade 3. Family history notable for intracranial aneurysm in maternal aunt. Immediate neurosurgery consultation for aneurysm securing (clipping vs coiling). Admit to Neuro-ICU. Initiate nimodipine for vasospasm prophylaxis. Strict blood pressure control (goal SBP 120-140). Serial neuro checks q1h. NPO for potential OR. Pain management with non-sedating analgesics. Seizure prophylaxis with levetiracetam."
+    }
+  ]
+}
